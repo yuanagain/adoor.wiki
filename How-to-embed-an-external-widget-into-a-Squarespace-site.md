@@ -9,7 +9,7 @@ In this tutorial, we show you how to embed an externally developed widget into a
 
 1. Select the page you wish to edit, and enter into page editing mode.
 
-![](https://github.com/yuanagain/adoor/blob/master/wiki/editpage.png | width=50)
+![](https://github.com/yuanagain/adoor/blob/master/wiki/editpage.png)
 
 2. Add an `Embed` element.
 
