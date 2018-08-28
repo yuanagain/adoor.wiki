@@ -1,4 +1,8 @@
-In this tutorial, we show you how to embed an externally developed widget into a Squarespace site.
+In this tutorial, we show you how to embed an externally developed widget into a Squarespace site. There are a number of methods:
+
+1. iFrame method
+2. External URL method
+3. Code injection method
 
 # iFrame Method
 *This method offers less flexibility in formatting but is compatible with the most widgets. What this method does in essence is create a minified web browser within your page which pulls a widget from a specified external source.*
@@ -34,3 +38,11 @@ where `YOUR_URL_HERE` is the URL of the widget. Note that `width` is given as a 
 
 
 ![](https://github.com/yuanagain/adoor/blob/master/wiki/iframe.png)
+
+# External URL
+
+Coming soon
+
+# Code Injection
+
+Coming soon
